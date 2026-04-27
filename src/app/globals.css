@@ -1,0 +1,181 @@
+@import "tailwindcss";
+
+:root {
+  --color-primary: #003087;
+  --color-secondary: #c8a000;
+  --color-accent: #e8f0fe;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4f8;
+  color: #1a202c;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #003087;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #001f5e;
+}
+
+/* Circuit animation background */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+@keyframes slide-in-left {
+  from { opacity: 0; transform: translateX(-30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slide-in-up {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.animate-slide-in-left {
+  animation: slide-in-left 0.6s ease-out forwards;
+}
+
+.animate-slide-in-up {
+  animation: slide-in-up 0.6s ease-out forwards;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+/* Wave animation */
+@keyframes wave {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.wave-animate {
+  animation: wave 15s linear infinite;
+}
+
+/* Sine wave SVG animation */
+@keyframes draw-wave {
+  to { stroke-dashoffset: 0; }
+}
+
+/* Waveform animation for simulation */
+@keyframes oscillate {
+  0% { transform: scaleY(1); }
+  25% { transform: scaleY(1.5); }
+  50% { transform: scaleY(0.5); }
+  75% { transform: scaleY(1.5); }
+  100% { transform: scaleY(1); }
+}
+
+/* Tab transitions */
+.tab-content {
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Circuit board pattern */
+.circuit-bg {
+  background-image: 
+    linear-gradient(rgba(0, 48, 135, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 48, 135, 0.05) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+/* Highlight boxes */
+.info-box {
+  border-left: 4px solid #003087;
+  background: linear-gradient(135deg, #e8f0fe, #f0f4ff);
+}
+
+.warning-box {
+  border-left: 4px solid #c8a000;
+  background: linear-gradient(135deg, #fffbeb, #fef3c7);
+}
+
+.success-box {
+  border-left: 4px solid #059669;
+  background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+}
+
+/* Card hover effects */
+.card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 48, 135, 0.15);
+}
+
+/* Navigation active state */
+.nav-active {
+  color: #c8a000;
+  border-bottom: 2px solid #c8a000;
+}
+
+/* Simulation canvas */
+.sim-canvas {
+  background: #0a0a1a;
+  border-radius: 8px;
+}
+
+/* Formula display */
+.formula {
+  font-family: 'Courier New', monospace;
+  background: #1e293b;
+  color: #7dd3fc;
+  padding: 12px 16px;
+  border-radius: 6px;
+  border-left: 3px solid #003087;
+}
+
+/* Progress bar */
+.progress-fill {
+  transition: width 0.5s ease-out;
+}
+
+/* Table styling */
+.data-table th {
+  background: #003087;
+  color: white;
+}
+.data-table tr:hover {
+  background: #e8f0fe;
+}
